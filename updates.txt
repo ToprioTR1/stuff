@@ -1,0 +1,14 @@
+;aiu;
+
+[Initial Update]
+Name = İlkOturum V3
+ProductVersion = 2.1.1.0
+URL = https://github.com/ToprioTR1/stuff/releases/download/v2-prerelease/IlkOturumReboot.exe
+Size = 586616422
+SHA256 = 6E883CC0BD638C251A80BBC2BA80367B7F0BD0A4CFC7334735D77489D0B7289F
+MD5 = b9fbc1b03da9cd25da78a9ec97f9048a
+ServerFileName = İlkOturumReboot.exe
+Flags = Sys64|Os64
+RegistryKey = HKUD\Software\aliYaprk\İlkOturum V3\Version
+Version = 2.1.1.0
+UpdatedApplications = İlkOturum Reborn[2.1-2.1.1]
